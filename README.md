@@ -1,3 +1,5 @@
+
+
 ## 介绍
 本汉化补丁用于 switch 平台「命运石之门：分歧组合」，需要一台能够运行 Atmosphere 自制固件（CFW）的 Nintendo Switch 主机。
 
@@ -10,7 +12,7 @@
 
 ## 使用方法
 从[Release](https://github.com/fl0w1nd/NS_Steins-Gate-Divergencies-Assort-CHS/releases)下载Text Only.zip并解压，然后将补丁中的 0100BE400CA2E000文件夹放到 SD:/atmosphere/contents/文件夹下。
-如果你需要CG汉化（部分汉化以及英文化）的请继续下载bg.zip，同样将补丁中的 0100BE400CA2E000文件夹放到 SD:/atmosphere/contents/文件夹下。
+如果你需要CG汉化（部分汉化以及英文化）的请继续下载bg.zip并解压，同样将补丁中的 0100BE400CA2E000文件夹放到 SD:/atmosphere/contents/文件夹下。
 
 >Release 包含两个文件，其中 Text Only 为主体翻译，包含游戏中所有的文本翻译，以及部分菜单翻译。
 >bg是游戏的CG汉化包，CG汉化中仅SG0为中文汉化，其余两部作品中包含文字部分的内容用英文版进行替换。
